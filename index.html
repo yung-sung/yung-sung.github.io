@@ -32,7 +32,7 @@
 
         <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous">
-        <link rel="stylesheet" href="css/style-12212025.css?v=20260805">
+        <link rel="stylesheet" href="css/style-12212025.css?v=20261215">
         <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
         <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
@@ -169,7 +169,11 @@
             </div>
             
             <div class="experience-section">
-                <div class="experience-scroll-container">
+                <div class="experience-scroll-hint" aria-hidden="true">
+                    <span>Scroll to see more</span>
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                <div class="experience-scroll-container" tabindex="0" aria-label="Professional experience. Scroll horizontally to see more.">
                     <div class="experience-list">
                         <a href="https://openai.com/" target="_blank" rel="noopener noreferrer" class="experience-item">
                             <div class="experience-logo">
@@ -318,7 +322,7 @@
                                 </div>
                                 <div class="pub-content">
                                     <h4>
-                                        <a href="https://arxiv.org/abs/2507.22062" target="_blank" rel="noopener noreferrer">
+                                        <a href="https://papers.neurips.cc/paper_files/paper/2025/hash/449fb670956a93b3d4d95167f72093e1-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">
                                             <b>MetaCLIP 2: A Worldwide Scaling Recipe</b>
                                         </a>
                                     </h4>
@@ -341,7 +345,7 @@
                                         <a href="https://howardhsu.github.io/" target="_blank" rel="noopener noreferrer">Hu Xu</a>
                                     </div>
                                     <div class="venue">
-                                        To appear at NeurIPS 2025. <a class="emph"><b> (Spotlight Paper) </b></a>
+                                        In <a href="https://papers.neurips.cc/paper_files/paper/2025/hash/449fb670956a93b3d4d95167f72093e1-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Advances in Neural Information Processing Systems 38 (NeurIPS 2025)</a>. <span class="emph"><b>(Spotlight Paper)</b></span>
                                     </div>
                                     <div class="links">
                                         <a href="bibs/chuang2025metaclip2.bib" target="_blank" rel="noopener noreferrer" type="text/plain">
@@ -350,7 +354,7 @@
                                         <a href="#" onclick="$('#metaclip2_abstract').toggle();return false;">
                                             <i class="fas fa-align-left"></i>abstract
                                         </a>
-                                        <a href="https://arxiv.org/pdf/2507.22062.pdf" target="_blank" rel="noopener noreferrer">
+                                        <a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/449fb670956a93b3d4d95167f72093e1-Paper-Conference.pdf" target="_blank" rel="noopener noreferrer">
                                             <i class="fas fa-file-pdf"></i>pdf
                                         </a>
                                         <a href="https://github.com/facebookresearch/MetaCLIP" target="_blank" rel="noopener noreferrer">
@@ -1089,6 +1093,10 @@
                         </a>
                     </div>
                 </div>
+                <div class="visitor-globe" aria-label="Visitor locations around the world">
+                    <div class="visitor-globe-label">Visitors around the world</div>
+                    <script type="text/javascript" id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=BejTxmHss0iYUDqO0ChTqrwfCr29bnfyoHsaNoBp1yE"></script>
+                </div>
             </footer>
         </div>
 
@@ -1306,11 +1314,16 @@
   journal={arXiv preprint arXiv:2504.13752},
   year={2025}
 }`,
-                    'chuang2025metaclip2': `@article{chuang2025metaclip2,
+                    'chuang2025metaclip2': `@inproceedings{chuang2025metaclip2,
   title={Meta CLIP 2: A Worldwide Scaling Recipe},
   author={Chuang, Yung-Sung and Li, Yang and Wang, Dong and Yeh, Ching-Feng and Lyu, Kehan and Raghavendra, Ramya and Glass, James and Huang, Lifei and Weston, Jason and Zettlemoyer, Luke and Chen, Xinlei and Liu, Zhuang and Xie, Saining and Yih, Wen-tau and Li, Shang-Wen and Xu, Hu},
-  journal={arXiv preprint arXiv:2507.22062},
-  year={2025}
+  booktitle={Advances in Neural Information Processing Systems},
+  volume={38, Main Conference},
+  pages={48009--48036},
+  year={2025},
+  publisher={Curran Associates, Inc.},
+  doi={10.52202/085713-1601},
+  url={https://proceedings.neurips.cc/paper_files/paper/2025/file/449fb670956a93b3d4d95167f72093e1-Paper-Conference.pdf}
 }`,
                     'fang2024joint': `@inproceedings{fang2024joint,
   title={Joint Inference of Retrieval and Generation for Passage Re-ranking},

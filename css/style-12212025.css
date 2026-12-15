@@ -237,6 +237,30 @@ ul.talks-list {
     margin-top: 10px;
 }
 
+.experience-scroll-hint {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 7px;
+    margin: 0 4px -8px 0;
+    color: #2a5298;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.experience-scroll-hint i {
+    animation: experience-scroll-nudge 1.6s ease-in-out infinite;
+}
+
+@keyframes experience-scroll-nudge {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(5px);
+    }
+}
+
 .experience-scroll-container {
     overflow-x: auto;
     overflow-y: hidden;
@@ -245,6 +269,16 @@ ul.talks-list {
     margin: 0 -10px;
     scrollbar-width: thin;
     scrollbar-color: #2a5298 #f0f0f0;
+    scroll-behavior: smooth;
+    scroll-padding-inline: 10px;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+}
+
+.experience-scroll-container:focus-visible {
+    outline: 2px solid #2a5298;
+    outline-offset: 3px;
+    border-radius: 6px;
 }
 
 .experience-scroll-container::-webkit-scrollbar {
@@ -266,13 +300,15 @@ ul.talks-list {
 }
 
 .experience-list {
-    display: inline-flex;
+    display: flex;
+    width: max-content;
     gap: 30px;
-    padding: 0 10px;
+    padding: 0 28px 0 10px;
 }
 
 .experience-item {
     display: inline-flex;
+    flex: 0 0 180px;
     flex-direction: column;
     align-items: center;
     text-align: center;
@@ -325,6 +361,37 @@ ul.talks-list {
     font-size: 0.85em;
     color: #666;
     line-height: 1.2;
+}
+
+@media (min-width: 992px) {
+    .experience-scroll-hint {
+        display: none;
+    }
+
+    .experience-scroll-container {
+        overflow-x: visible;
+        margin: 0;
+        padding: 20px 0;
+    }
+
+    .experience-list {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 16px;
+        width: 100%;
+        padding: 0;
+    }
+
+    .experience-item {
+        width: 100%;
+        min-width: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .experience-scroll-hint i {
+        animation: none;
+    }
 }
 
 /* News section styling */
@@ -914,6 +981,7 @@ ul.honors-list {
     /* Experience Section - Mobile Optimizations */
     .experience-item {
         width: 140px;
+        flex-basis: 140px;
     }
     
     .experience-logo {
@@ -1267,6 +1335,32 @@ ul.honors-list {
 
 .footer-logo-mit {
     height: 42px;
+}
+
+.visitor-globe {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 260px;
+    margin: 18px auto 0;
+    padding: 14px 0 6px;
+    color: #8a8a8a;
+    text-align: center;
+}
+
+.visitor-globe-label {
+    margin-bottom: 8px;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.visitor-globe iframe,
+.visitor-globe canvas,
+.visitor-globe object {
+    max-width: 100%;
 }
 
 @media (max-width: 767.98px) {
